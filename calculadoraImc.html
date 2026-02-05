@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+    <link rel="stylesheet" href="estilizar.css">
+</head>  
+<body>
+    <div class="container">
+        <h1>Calculadora de IMC</h1>
+        <p>Descubra se você está no peso ideal</p>
+
+        <label for="pesoAtual">Informe seu peso em Kg:</label>
+        <input type="number" id="pesoAtual">
+
+        <label for="altura">Informe sua altura em metros:</label>
+        <input type="number" id="altura">
+
+        <p id="imcCalculado"></p>
+        <p id="classificacaoImc"></p>
+
+        <button onclick="calcularImc()">Calcular IMC</button>
+    </div>
+
+    <script src="imc.js"></script>
+</body>
